@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\lokanusa_app\build\windows\x64\CMakeFiles\bf7d24318744f3e8443a574bec17fd16\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{881FFB64-DC88-3E00-81D8-C697CBE192B6}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
